@@ -1,0 +1,11 @@
+skill: meeting-notes-to-actions
+should_trigger:
+- 'can you clean up what we agreed in standup? notes: - Priya to fix login bug by thu - we''re dropping the CSV export - Sam checks w/ legal re: retention'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing
+- here's the otter transcript from the pricing sync, who owns what and what did we actually decide?
+- notes from the incident review call yesterday are messy. I don't need the full write-up, just pull out who's doing what follow-up from that call
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- 'need a slack post for #general announcing the design team now reports to product starting jan 6. warm but short'

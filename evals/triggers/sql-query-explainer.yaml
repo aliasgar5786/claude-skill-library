@@ -1,0 +1,12 @@
+skill: sql-query-explainer
+should_trigger:
+- what is this query actually doing? SELECT u.id, COUNT(o.id) FROM users u LEFT JOIN orders o ON o.user_id=u.id WHERE o.created_at > '2024-01-01' GROUP BY 1
+- my revenue number doesn't match finance's. here's the query I used, is something wrong with it? SELECT SUM(p.amount) FROM payments p JOIN refunds r ON r.payment_id = p.id
+- inherited this monster CTE from someone who left. can you walk me through it line by line and tell me if anything looks off
+- before I run this in prod, sanity check it? DELETE FROM sessions WHERE last_seen < NOW() - INTERVAL '30 days' OR user_id IS NULL
+- why does this return dupes? SELECT a.*, b.plan FROM accounts a JOIN subscriptions b ON a.id=b.account_id
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing

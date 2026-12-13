@@ -1,0 +1,7 @@
+# Library-wide rules the linter enforces. Change these to fit your org.
+categories: [operations, product, engineering-ops, data, procurement, strategy, customer-success]
+statuses: [draft, approved, deprecated]
+min_description_chars: 120       # shorter descriptions route poorly (see evals/routing)
+max_body_lines: 500              # Agent Skills spec recommendation
+warn_body_lines: 300
+collision_threshold: 0.35        # TF-IDF cosine between two descriptions that triggers a review

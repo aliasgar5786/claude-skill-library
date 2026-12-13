@@ -1,0 +1,12 @@
+skill: customer-feedback-themes
+should_trigger:
+- pasted ~200 NPS comments from last month. what are people complaining about most? group them
+- I've got notes from 14 customer interviews - what patterns keep coming up across them?
+- here's a CSV export of app store reviews, can you cluster into the main topics with counts and example quotes
+- support tagged 600 tickets as 'other' this quarter. dumped the text below - what buckets do they fall into?
+- survey open-text responses for 'what would you improve?' - sort into themes, rank by how often
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing

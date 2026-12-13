@@ -1,0 +1,12 @@
+skill: data-request-intake
+should_trigger:
+- my VP said 'I want to see how the new onboarding is doing' and wants a dashboard. help me figure out what to actually ask the analytics team for
+- sales keeps asking for 'churn numbers.' can you help me turn that into a proper ticket for the data team? metric def, time range, segments, etc
+- can you pull me some numbers on how many people use the export button? not sure which table, just want to know if it's worth keeping
+- 'marketing wants ''a dashboard for campaigns''. before I bug the BI team, help me scope what they actually need: questions, metrics, cadence'
+- someone in finance asked for 'everything on enterprise accounts' by friday. help me nail down what they actually mean before I send it to analytics
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing

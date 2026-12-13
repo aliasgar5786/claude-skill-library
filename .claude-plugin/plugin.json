@@ -1,0 +1,9 @@
+{
+  "name": "ops-skill-library",
+  "description": "Ops, product and data skills with a linted authoring standard.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Aliasgar Ahmedali"
+  },
+  "license": "MIT"
+}

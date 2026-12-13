@@ -1,0 +1,11 @@
+skill: release-notes-writer
+should_trigger:
+- 'here are the merged PRs for 3.8, can you write the customer-facing what''s new? #812 dark mode, #820 faster search, #833 fix csv timezone bug'
+- we fixed the bug that was dropping webhook events. need a short line for this month's product update customers will see, no internal details
+- turn this changelog into something our users would actually want to read in the app's updates panel
+- feature's done and shipping thursday. need the copy for the help center 'new this month' page, bullets ok
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing

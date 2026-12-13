@@ -1,0 +1,12 @@
+# "Typical first draft" descriptions: a reasonable one-line summary of what the skill does,
+# with no trigger clause and no boundaries. This is the baseline the authoring standard is tested against.
+meeting-notes-to-actions: Summarizes meeting notes into action items.
+prd-drafter: Writes product requirements documents.
+weekly-status-report: Writes weekly project status reports.
+incident-postmortem: Writes incident postmortems.
+sql-query-explainer: Explains SQL queries.
+vendor-email-reply: Drafts replies to vendor emails.
+data-request-intake: Structures data requests from stakeholders.
+release-notes-writer: Writes release notes.
+okr-check-in: Writes OKR check-ins.
+customer-feedback-themes: Finds themes in customer feedback.

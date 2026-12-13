@@ -1,0 +1,23 @@
+name: skills
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml pytest
+      - run: python -m skilllib lint
+      - name: Version bump required for changed skills
+        if: github.event_name == 'pull_request'
+        run: python -m skilllib version-check origin/${{ github.base_ref }}
+      - run: pytest -q
+      - run: python -m skilllib package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skill-zips
+          path: dist/

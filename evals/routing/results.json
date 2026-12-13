@@ -1,0 +1,78 @@
+{
+ "lexical, v0": {
+  "all": [
+   16,
+   60
+  ],
+  "in_scope": [
+   6,
+   45
+  ],
+  "tricky": [
+   11,
+   30
+  ],
+  "none_correct": [
+   10,
+   15
+  ],
+  "wrong_skill": 12
+ },
+ "lexical, v1": {
+  "all": [
+   29,
+   60
+  ],
+  "in_scope": [
+   17,
+   45
+  ],
+  "tricky": [
+   13,
+   30
+  ],
+  "none_correct": [
+   12,
+   15
+  ],
+  "wrong_skill": 7
+ },
+ "Claude, v0 (preview)": {
+  "all": [
+   59,
+   60
+  ],
+  "in_scope": [
+   45,
+   45
+  ],
+  "tricky": [
+   29,
+   30
+  ],
+  "none_correct": [
+   14,
+   15
+  ],
+  "wrong_skill": 1
+ },
+ "Claude, v1 (preview)": {
+  "all": [
+   60,
+   60
+  ],
+  "in_scope": [
+   45,
+   45
+  ],
+  "tricky": [
+   30,
+   30
+  ],
+  "none_correct": [
+   15,
+   15
+  ],
+  "wrong_skill": 0
+ }
+}

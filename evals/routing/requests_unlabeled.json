@@ -1,0 +1,242 @@
+[
+ {
+  "id": "R01",
+  "text": "end of Q3 - score our KRs pls. KR1 grow WAU to 50k (hit 44k), KR2 cut p95 latency to 300ms (we're at 280), KR3 launch 3 integrations (launched 1)"
+ },
+ {
+  "id": "R02",
+  "text": "customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic"
+ },
+ {
+  "id": "R03",
+  "text": "can you clean up what we agreed in standup? notes: - Priya to fix login bug by thu - we're dropping the CSV export - Sam checks w/ legal re: retention"
+ },
+ {
+  "id": "R04",
+  "text": "what is this query actually doing? SELECT u.id, COUNT(o.id) FROM users u LEFT JOIN orders o ON o.user_id=u.id WHERE o.created_at > '2024-01-01' GROUP BY 1"
+ },
+ {
+  "id": "R05",
+  "text": "Datadog just emailed saying our renewal is going up 18%. help me write back pushing for a multi-year at current price"
+ },
+ {
+  "id": "R06",
+  "text": "here are the merged PRs for 3.8, can you write the customer-facing what's new? #812 dark mode, #820 faster search, #833 fix csv timezone bug"
+ },
+ {
+  "id": "R07",
+  "text": "need a spec for adding SSO to the admin console. target is enterprise customers, must support Okta + Azure AD, ship Q2"
+ },
+ {
+  "id": "R08",
+  "text": "leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week"
+ },
+ {
+  "id": "R09",
+  "text": "write SQL for monthly active users: count distinct user_id from events where event_type='session_start', grouped by month, postgres"
+ },
+ {
+  "id": "R10",
+  "text": "pasted ~200 NPS comments from last month. what are people complaining about most? group them"
+ },
+ {
+  "id": "R11",
+  "text": "checkout was down 47 min yesterday after a bad config push. need the blameless write-up w/ timeline, root cause, and follow-ups"
+ },
+ {
+  "id": "R12",
+  "text": "my VP said 'I want to see how the new onboarding is doing' and wants a dashboard. help me figure out what to actually ask the analytics team for"
+ },
+ {
+  "id": "R13",
+  "text": "pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing"
+ },
+ {
+  "id": "R14",
+  "text": "need a slack post for #general announcing the design team now reports to product starting jan 6. warm but short"
+ },
+ {
+  "id": "R15",
+  "text": "my revenue number doesn't match finance's. here's the query I used, is something wrong with it? SELECT SUM(p.amount) FROM payments p JOIN refunds r ON r.payment_id = p.id"
+ },
+ {
+  "id": "R16",
+  "text": "mid-quarter check: are we on track for what we committed to in October? give me a confidence score per key result, not a project update"
+ },
+ {
+  "id": "R17",
+  "text": "need to reply to our packaging supplier, they sent invoice #4471 twice and charged for 2 pallets we never got"
+ },
+ {
+  "id": "R18",
+  "text": "we fixed the bug that was dropping webhook events. need a short line for this month's product update customers will see, no internal details"
+ },
+ {
+  "id": "R19",
+  "text": "had a 45 min call with Acme's CTO today, here's the transcript. what did they say about their pain points with our product?"
+ },
+ {
+  "id": "R20",
+  "text": "can you write up the problem statement, goals, non-goals, and requirements for the bulk-edit feature? eng kickoff is monday"
+ },
+ {
+  "id": "R21",
+  "text": "need to send the friday update to the VPs on the migration project - green overall, payments milestone slipped a week, risk on vendor API"
+ },
+ {
+  "id": "R22",
+  "text": "sales keeps asking for 'churn numbers.' can you help me turn that into a proper ticket for the data team? metric def, time range, segments, etc"
+ },
+ {
+  "id": "R23",
+  "text": "I've got notes from 14 customer interviews - what patterns keep coming up across them?"
+ },
+ {
+  "id": "R24",
+  "text": "we shipped the fix for last week's sync outage. I need the internal what-went-wrong doc for eng, not the customer changelog"
+ },
+ {
+  "id": "R25",
+  "text": "build me the Q4 board deck: ARR, burn, runway, key hires, top 3 risks"
+ },
+ {
+  "id": "R26",
+  "text": "here's the otter transcript from the pricing sync, who owns what and what did we actually decide?"
+ },
+ {
+  "id": "R27",
+  "text": "inherited this monster CTE from someone who left. can you walk me through it line by line and tell me if anything looks off"
+ },
+ {
+  "id": "R28",
+  "text": "got an email from 'customer success' at Snowflake saying we're over our committed credits and they'll bill overage. how do I respond?"
+ },
+ {
+  "id": "R29",
+  "text": "help me write my self-review for perf season, I led the billing migration and mentored two juniors"
+ },
+ {
+  "id": "R30",
+  "text": "how'd we do on our quarterly goals? need 0-1.0 grades and a one-liner on each for the review"
+ },
+ {
+  "id": "R31",
+  "text": "turn this changelog into something our users would actually want to read in the app's updates panel"
+ },
+ {
+  "id": "R32",
+  "text": "can you write a runbook for failing over the primary DB? step by step w/ commands"
+ },
+ {
+  "id": "R33",
+  "text": "we haven't built it yet but I need the doc that tells eng what offline mode should do: user stories, acceptance criteria, edge cases"
+ },
+ {
+  "id": "R34",
+  "text": "can you pull me some numbers on how many people use the export button? not sure which table, just want to know if it's worth keeping"
+ },
+ {
+  "id": "R35",
+  "text": "here's a CSV export of app store reviews, can you cluster into the main topics with counts and example quotes"
+ },
+ {
+  "id": "R36",
+  "text": "summarize the week on the data platform rewrite for my director - I'll paste in notes from 4 different syncs plus jira status"
+ },
+ {
+  "id": "R37",
+  "text": "write a JD for a senior data analyst, remote, SQL + dbt, reports to head of analytics"
+ },
+ {
+  "id": "R38",
+  "text": "can you help me do the RCA doc for the sev2 on tuesday? DB failover didn't trigger, timeline below"
+ },
+ {
+  "id": "R39",
+  "text": "notes from the incident review call yesterday are messy. I don't need the full write-up, just pull out who's doing what follow-up from that call"
+ },
+ {
+  "id": "R40",
+  "text": "can you set our OKRs for next quarter? we're a 6-person platform team, focus is reliability"
+ },
+ {
+  "id": "R41",
+  "text": "our account manager at the staffing agency wants to raise contractor rates in Jan. draft a reply asking them to hold rates through Q1"
+ },
+ {
+  "id": "R42",
+  "text": "before I run this in prod, sanity check it? DELETE FROM sessions WHERE last_seen < NOW() - INTERVAL '30 days' OR user_id IS NULL"
+ },
+ {
+  "id": "R43",
+  "text": "feature's done and shipping thursday. need the copy for the help center 'new this month' page, bullets ok"
+ },
+ {
+  "id": "R44",
+  "text": "draft a reply to a candidate who asked about our parental leave policy before accepting the offer"
+ },
+ {
+  "id": "R45",
+  "text": "support tagged 600 tickets as 'other' this quarter. dumped the text below - what buckets do they fall into?"
+ },
+ {
+  "id": "R46",
+  "text": "marketing wants 'a dashboard for campaigns'. before I bug the BI team, help me scope what they actually need: questions, metrics, cadence"
+ },
+ {
+  "id": "R47",
+  "text": "write this week's project update for leadership: done: auth cutover. next: load testing. blocked: waiting on security sign-off"
+ },
+ {
+  "id": "R48",
+  "text": "compare these two CRM vendors' pricing pages and tell me which is cheaper for 40 seats"
+ },
+ {
+  "id": "R49",
+  "text": "here's the slack dump from the outage war room. turn it into the after-action doc w/ timeline + contributing factors"
+ },
+ {
+  "id": "R50",
+  "text": "I want to propose a usage dashboard inside the product for our customers. need the one-pager w/ requirements for design + eng"
+ },
+ {
+  "id": "R51",
+  "text": "translate this paragraph into Spanish for our LATAM landing page"
+ },
+ {
+  "id": "R52",
+  "text": "grade these: O: Make onboarding effortless. KR: activation 40%->55% (now 51%). KR: TTFV < 10 min (now 14). KR: onboarding NPS 30+ (now 33)"
+ },
+ {
+  "id": "R53",
+  "text": "agenda for tomorrow's quarterly planning offsite? 3 hours, 8 people"
+ },
+ {
+  "id": "R54",
+  "text": "why does this return dupes? SELECT a.*, b.plan FROM accounts a JOIN subscriptions b ON a.id=b.account_id"
+ },
+ {
+  "id": "R55",
+  "text": "can you answer this: 'Hi, per our agreement your annual license auto-renews on 1/15. Please confirm PO.' we want to cut seats from 50 to 35 first"
+ },
+ {
+  "id": "R56",
+  "text": "write the error message copy for when a file upload fails in the app"
+ },
+ {
+  "id": "R57",
+  "text": "leadership wants grades on our Q4 targets before planning, numbers below. not the weekly update, the goal scoring"
+ },
+ {
+  "id": "R58",
+  "text": "someone in finance asked for 'everything on enterprise accounts' by friday. help me nail down what they actually mean before I send it to analytics"
+ },
+ {
+  "id": "R59",
+  "text": "survey open-text responses for 'what would you improve?' - sort into themes, rank by how often"
+ },
+ {
+  "id": "R60",
+  "text": "make a gantt chart from this project plan, 12 tasks w/ dependencies"
+ }
+]

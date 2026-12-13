@@ -1,0 +1,14 @@
+{
+  "name": "aliasgar-skills",
+  "owner": {
+    "name": "Aliasgar Ahmedali"
+  },
+  "description": "A linted, versioned library of Agent Skills for ops, product and data teams.",
+  "plugins": [
+    {
+      "name": "ops-skill-library",
+      "source": "./",
+      "description": "Ops, product and data skills with a linted authoring standard."
+    }
+  ]
+}

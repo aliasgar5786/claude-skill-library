@@ -1,0 +1,11 @@
+skill: incident-postmortem
+should_trigger:
+- checkout was down 47 min yesterday after a bad config push. need the blameless write-up w/ timeline, root cause, and follow-ups
+- we shipped the fix for last week's sync outage. I need the internal what-went-wrong doc for eng, not the customer changelog
+- can you help me do the RCA doc for the sev2 on tuesday? DB failover didn't trigger, timeline below
+- here's the slack dump from the outage war room. turn it into the after-action doc w/ timeline + contributing factors
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing

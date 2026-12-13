@@ -1,0 +1,12 @@
+skill: okr-check-in
+should_trigger:
+- end of Q3 - score our KRs pls. KR1 grow WAU to 50k (hit 44k), KR2 cut p95 latency to 300ms (we're at 280), KR3 launch 3 integrations (launched 1)
+- 'mid-quarter check: are we on track for what we committed to in October? give me a confidence score per key result, not a project update'
+- how'd we do on our quarterly goals? need 0-1.0 grades and a one-liner on each for the review
+- 'grade these: O: Make onboarding effortless. KR: activation 40%->55% (now 51%). KR: TTFV < 10 min (now 14). KR: onboarding NPS 30+ (now 33)'
+- leadership wants grades on our Q4 targets before planning, numbers below. not the weekly update, the goal scoring
+should_not_trigger:
+- customer emailed furious that their order arrived broken and support ignored them for a week. help me write a reply that doesn't sound robotic
+- leadership wants the usual weekly red/yellow/green on Atlas - not the quarterly scoring, just where we are this week
+- 'write SQL for monthly active users: count distinct user_id from events where event_type=''session_start'', grouped by month, postgres'
+- pasted my notes from today's leadership sync below, just need the recap of that one meeting w/ owners + due dates, not the weekly thing
